@@ -1,0 +1,7 @@
+# Binaries
+*.exe
+*.dll
+*.out
+
+# Go build cache
+bin/
